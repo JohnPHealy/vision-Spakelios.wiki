@@ -8,4 +8,7 @@ I also began investigating how it would work out in unity, I liked the idea of s
 
 I decided on a more literal interpretation of vision as an eye and made it so that it follows the player as they move around. They are also animated so they blink too! I made too custom sprites the eye and a cat who as of right now acts as the player. 
 
-![cat](https://cdn.discordapp.com/attachments/828690028641124383/829772076553601045/unknown.png)
+![eye](https://media.discordapp.net/attachments/828690028641124383/829739504331915284/tilesheet.png)
+![cat](https://cdn.discordapp.com/attachments/828690028641124383/828804630983999560/kitty.png)
+
+
