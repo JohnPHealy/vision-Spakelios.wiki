@@ -13,3 +13,7 @@ I decided on a more literal interpretation of vision as an eye and made it so th
 ![blink](https://cdn.discordapp.com/attachments/828690028641124383/828999771195834429/but-evil1.gif)
 
 ![cat](https://media.discordapp.net/attachments/828690028641124383/829774766759608361/cat_eye.gif)
+
+The tiles are also custom made
+![tile](https://cdn.discordapp.com/attachments/828690028641124383/829776001516437534/tile.png)
+![tile](https://cdn.discordapp.com/attachments/828690028641124383/829776001516437534/tile.png)
