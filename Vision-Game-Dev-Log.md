@@ -13,7 +13,7 @@ From here I decided to focus on small scenes I could use as showcases of differe
 
 The final one would be a small area focused on leading the companion to a waypoint and triggering a change to the “healed” sprite. Completing the game. This was also where I focused on triggering animations through scripts, in this case by using OnTriggerCollider2D and comparing tags. 
 
-{gif of eye changing colour}
+![start to finish](https://media.discordapp.net/attachments/828690028641124383/833090110793711616/yooooo.gif)
 
 Eventually leading to additional UI elements such as dialogue boxes. Which proved to be more challenging than expected, with many issues such as text box animations not appearing when triggered, box size changing inexplicably between builds and not being present in unity. Ultimately it worked quite well creating a more definite beginning and end.
 
