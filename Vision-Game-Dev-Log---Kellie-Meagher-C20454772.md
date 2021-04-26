@@ -23,9 +23,11 @@ I also added a Start Menu and control screen in response to feedback as the cont
 
 In further response to feedback I implemented a shooting system as well as a penalty for running into the enemies resetting the scene. Initially I also had a health bar on the enemies but it proved rather complicated and somewhat buggy and I opted to remove it.
 
+Overall I'm quite proud of it as basic as its level design is, over the year I've come to terms with the fact I'm better suited to filling a level and the nature of its content rather than the layout. Which makes project such as this one quite a challenge when done alone, however I decided that I'd make the most of it and to at least flesh it out more then my previous projects in terms of scripts and interactables. 
+
 REFERENCES:
 https://assetstore.unity.com/packages/3d/environments/2d-pixelart-isometric-blocks-115039 // for tile mapping 
 https://opengameart.org/content/magic-blue-fire // for shooting
-https://www.youtube.com/channel/UCO8iVbK5YAT_Gmd41WwzJ2w // distorted pixels
-https://www.youtube.com/channel/UCYbK_tjZ2OrIZFBvU6CCMiA // brackeys 
+https://www.youtube.com/channel/UCO8iVbK5YAT_Gmd41WwzJ2w // distorted pixels // code
+https://www.youtube.com/channel/UCYbK_tjZ2OrIZFBvU6CCMiA // brackeys // code
 https://www.dafont.com/6809-chargen.font // font
