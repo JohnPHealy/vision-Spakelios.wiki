@@ -1,4 +1,3 @@
-PLAY HERE => https://spakelios.itch.io/eye-drops
 I began working with new tiles, built for elevation to give a better sense of depth. I wanted to use this project as a learning opportunity about a new perspective, which in this case is 2D isometric. 
 
 Which resulted in needing 2 tile maps. One as the floor and one as an elevated surface, for walls and crates though I didn't use too much of this primarily because of collision detection issues. Which remained an issue throughout the entire project despite my best efforts. 
