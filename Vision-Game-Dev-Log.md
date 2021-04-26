@@ -17,12 +17,12 @@ The final one would be a small area focused on leading the companion to a waypoi
 
 Eventually leading to additional UI elements such as dialogue boxes. Which proved to be more challenging than expected, with many issues such as text box animations not appearing when triggered, box size changing inexplicably between builds and not being present in unity. Ultimately it worked quite well creating a more definite beginning and end.
 
-{text box example}
-
+![text box](https://media.discordapp.net/attachments/828690028641124383/835970662085951558/actual_pain.gif)
 
 I also added a Start Menu and control screen in response to feedback as the controls were not very clear in playtesting. As well as this I added an end screen to give it a more definitive ending as well as allow for multiple playthroughs without resetting for convenience, as well as an option to close the application from the main menu. All of which is accompanied by custom made music as basic as it may be. 
 
-{various screens}
+![start](https://media.discordapp.net/attachments/828690028641124383/834539995624505364/unknown.png)
+![end](https://media.discordapp.net/attachments/828690028641124383/834774067831635978/unknown.png)
 
 In further response to feedback I implemented a shooting system as well as a penalty for running into the enemies resetting the scene. Initially I also had a health bar on the enemies but it proved rather complicated and somewhat buggy and I opted to remove it. 
 
