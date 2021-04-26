@@ -3,10 +3,12 @@ Began working with new tiles, built for elevation to give a better sense of dept
 Which resulted in needing 2 tile maps. One as the floor and one as an elevated surface, for walls and crates though I didn't use too much of this primarily because of collision detection issues. Which remained an issue throughout the entire project despite my best efforts. 
 
 ![test with new sprites](https://media.discordapp.net/attachments/828690028641124383/831965154815770684/unknown.png)
+![test with new sprites](https://media.discordapp.net/attachments/828690028641124383/831966784504201226/unknown.png)
 
 From here I decided to focus on small scenes I could use as showcases of different new skills or scripting. The initial area of “tutorial” was to show movement and perspective, as well as being able to pick up collectables. Scene 2 focused on some amount of enemy interaction and more collectables now with responsive UI, though not consistent through scenes. 
 
-{scene 2 initial stages and enemy inclusion} 
+![Collectables](https://media.discordapp.net/attachments/828690028641124383/832638711115939870/owo.gif) 
+
 
 The final one would be a small area focused on leading the companion to a waypoint and triggering a change to the “healed” sprite. Completing the game. This was also where I focused on triggering animations through scripts, in this case by using OnTriggerCollider2D and comparing tags. 
 
