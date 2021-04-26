@@ -8,6 +8,7 @@ Which resulted in needing 2 tile maps. One as the floor and one as an elevated s
 From here I decided to focus on small scenes I could use as showcases of different new skills or scripting. The initial area of “tutorial” was to show movement and perspective, as well as being able to pick up collectables. Scene 2 focused on some amount of enemy interaction and more collectables now with responsive UI, though not consistent through scenes. 
 
 ![Collectables](https://media.discordapp.net/attachments/828690028641124383/832638711115939870/owo.gif) 
+![collectable sprite(https://media.discordapp.net/attachments/828690028641124383/832075617619935252/unknown.png)
 
 
 The final one would be a small area focused on leading the companion to a waypoint and triggering a change to the “healed” sprite. Completing the game. This was also where I focused on triggering animations through scripts, in this case by using OnTriggerCollider2D and comparing tags. 
