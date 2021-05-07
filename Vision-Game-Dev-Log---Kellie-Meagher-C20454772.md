@@ -21,7 +21,7 @@ I also added a Start Menu and control screen in response to feedback as the cont
 ![start](https://media.discordapp.net/attachments/828690028641124383/834539995624505364/unknown.png)
 ![end](https://media.discordapp.net/attachments/828690028641124383/834774067831635978/unknown.png)
 
-In further response to feedback I implemented a shooting system as well as a penalty for running into the enemies resetting the scene. Initially I also had a health bar on the enemies but it proved rather complicated and somewhat buggy and I opted to remove it. 
+In further response to feedback I implemented a shooting system as well as a penalty for running into the enemies resetting the scene. Initially I also had a health bar on the enemies but it proved rather complicated and somewhat buggy and I opted to remove it.  Further more the webgl build used for itch seem to have a few issues that did not exist it the pc build version, or even within the unity player itself.
 
 Overall I'm quite proud of it as basic as its level design is, over the year I've come to terms with the fact I'm better suited to filling a level and the nature of its content rather than the layout. Which makes project such as this one quite a challenge when done alone, however I decided that I'd make the most of it and to at least flesh it out more then my previous projects in terms of scripts, interactables and general interactivity. Though perhaps too ambitious in some of my attempts. 
 
